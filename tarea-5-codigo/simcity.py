@@ -2,7 +2,7 @@
 # Integrantes (nombre y cédula, uno por línea):
 # - Jonathan Sarli 30496924
 # - Diego Moreno 32226501
-# - 
+# - Gabriel Jiménez 3200185
 
 # haga su tarea aqui
 import json
