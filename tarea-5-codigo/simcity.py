@@ -1,7 +1,7 @@
 # Equipo (nombre del grupo): Innova
 # Integrantes (nombre y cédula, uno por línea):
 # - Jonathan Sarli 30496924
-# - 
+# - Diego Moreno 32226501
 # - 
 
 # haga su tarea aqui
